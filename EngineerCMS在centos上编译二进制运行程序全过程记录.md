@@ -16,14 +16,14 @@ Loading mirror speeds from cached hostfile
 
 正在解决依赖关系
 
---> 正在检查事务
----> 软件包 golang.x86_64.0.1.9.4-1.el7 将被 安装
---> 正在处理依赖关系 golang-src = 1.9.4-1.el7，它被软件包 golang-1.9.4-1.el7.x86_64 需要
---> 正在处理依赖关系 golang-bin = 1.9.4-1.el7，它被软件包 golang-1.9.4-1.el7.x86_64 需要
---> 正在检查事务
----> 软件包 golang-bin.x86_64.0.1.9.4-1.el7 将被 安装
----> 软件包 golang-src.noarch.0.1.9.4-1.el7 将被 安装
---> 解决依赖关系完成
+* --> 正在检查事务
+* ---> 软件包 golang.x86_64.0.1.9.4-1.el7 将被 安装
+* --> 正在处理依赖关系 golang-src = 1.9.4-1.el7，它被软件包 golang-1.9.4-1.el7.x86_64 需要
+* --> 正在处理依赖关系 golang-bin = 1.9.4-1.el7，它被软件包 golang-1.9.4-1.el7.x86_64 需要
+* --> 正在检查事务
+* ---> 软件包 golang-bin.x86_64.0.1.9.4-1.el7 将被 安装
+* ---> 软件包 golang-src.noarch.0.1.9.4-1.el7 将被 安装
+* --> 解决依赖关系完成
 
 依赖关系解决
 
@@ -62,22 +62,22 @@ Transaction test succeeded
 
 Running transaction
 
-  正在安装    : golang-src-1.9.4-1.el7.noarch                               1/3 
-  正在安装    : golang-1.9.4-1.el7.x86_64                                   2/3 
-  正在安装    : golang-bin-1.9.4-1.el7.x86_64                               3/3 
-  验证中      : golang-bin-1.9.4-1.el7.x86_64                               1/3 
-  验证中      : golang-1.9.4-1.el7.x86_64                                   2/3 
-  验证中      : golang-src-1.9.4-1.el7.noarch                               3/3 
+*   正在安装    : golang-src-1.9.4-1.el7.noarch                               1/3 
+*   正在安装    : golang-1.9.4-1.el7.x86_64                                   2/3 
+*   正在安装    : golang-bin-1.9.4-1.el7.x86_64                               3/3 
+*   验证中      : golang-bin-1.9.4-1.el7.x86_64                               1/3 
+*   验证中      : golang-1.9.4-1.el7.x86_64                                   2/3 
+*   验证中      : golang-src-1.9.4-1.el7.noarch                               3/3 
 
-已安装:
+* 已安装:
 
-  golang.x86_64 0:1.9.4-1.el7   
-                                                
-作为依赖被安装:
+*   golang.x86_64 0:1.9.4-1.el7   
+*                                                 
+* 作为依赖被安装:
 
-  golang-bin.x86_64 0:1.9.4-1.el7        golang-src.noarch 0:1.9.4-1.el7  
-     
-完毕！
+*   golang-bin.x86_64 0:1.9.4-1.el7        golang-src.noarch 0:1.9.4-1.el7  
+*      
+* 完毕！
 
 查看安装状态：
 
@@ -86,13 +86,13 @@ Running transaction
 *golang-1.9.4-1.el7.x86_64
 *golang-bin-1.9.4-1.el7.x86_64
 
-安装GO环境变量
+* 安装GO环境变量
 
-创建 mk root/ gorepository目录，后面的插件源程序、src项目目录，CMS目录都在这个目录中运行。
+* 创建 mk root/ gorepository目录，后面的插件源程序、src项目目录，CMS目录都在这个目录中运行。
 
-[root@bogon EngineerCMS-master]# export GOPATH=/root/gorepository
+* [root@bogon EngineerCMS-master]# export GOPATH=/root/gorepository
 
-[root@bogon EngineerCMS-master]# go env
+* [root@bogon EngineerCMS-master]# go env
 
 * GOARCH="amd64"
 * GOBIN="/usr/lib/golang/bin"
