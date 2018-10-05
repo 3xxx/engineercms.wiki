@@ -168,21 +168,23 @@ Running transaction
 * [root@bogon beego]# dir
 * admin  bee
 
-如果缺失就自己去github下载。记得有一个插件需要在golang.org中下载，天朝这边进不去，可通过github下载路径，下完后，放回golang.org目录即可。那个目录路径如下：..src/golang.org/x/net
+* 如果缺失就自己去github下载。记得有一个插件需要在golang.org中下载，天朝这边进不去，可通过github下载路径，下完后，放回golang.org目录即可。那个目录路径如下：..src/golang.org/x/net
 
-目录有 AUTHORS CONTRIBUTORS http2….等，手打的。直接去github.com/x/net全部打包过来的。
+* 目录有 AUTHORS CONTRIBUTORS http2….等，手打的。直接去github.com/x/net全部打包过来的。
 
-一切就绪后，进入从github下载完成的  EngineerCMS-master目录，[root@bogon EngineerCMS-master]# go  build main.go
+* 一切就绪后，进入从github下载完成的  EngineerCMS-master目录，
 
-生成的主程序就在当前目录，直接执行即可
+* [root@bogon EngineerCMS-master]# go  build main.go
 
-[root@bogon EngineerCMS-master]# ./main
+* 生成的主程序就在当前目录，直接执行即可
 
-Linux系统需要常驻后台运行，可使用这个语句执行：
+* [root@bogon EngineerCMS-master]# ./main
 
-nohup   ./main > pso.file 2>&1 &
+* Linux系统需要常驻后台运行，可使用这个语句执行：
 
-开机自动执行文件方法略，可以自己百度一下。
+* nohup   ./main > pso.file 2>&1 &
+
+* 开机自动执行文件方法略，可以自己百度一下。
 
 # 四、排错要点
 
