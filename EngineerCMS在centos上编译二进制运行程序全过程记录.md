@@ -1,5 +1,5 @@
 # 一、EngineerCMS运行环境要求
-EngineerCMS是由水电院秦工主持开发的一款适合国人使用的文档共享高速协同通讯平台。该平台采用GO语言和Beego框架，使用Sqlite3数据库，由OnlyOffice提供文档协作服务。可编译成Windows、MAC、Linux系统二进制程序直接运行的WEB HTTP服务，用户可直接通过电脑、手机、平板在线访问、编辑常用文档。支持WORD、XLSX、PPTX、WPS、PDF、TXT、DWG等文档格式。每一台电脑、每个服务器均可成为独立的服务器，从而实现数据的分布式协同或独立式外网协同。感谢秦工的热情分享！感谢秦工对我的帮助。如有其它建议或者疑问可@我，lfj_9413@qq.com。
+EngineerCMS是由水电院秦工主持开发的一款适合国人使用的文档共享高速协同（协作）通讯平台。该平台采用GO语言和Beego框架，使用Sqlite3数据库，由OnlyOffice提供文档协作服务。可编译成Windows、MAC、Linux系统二进制程序直接运行的WEB HTTP服务，用户可直接通过电脑、手机、平板在线访问、编辑常用文档。支持WORD、XLSX、PPTX、WPS、PDF、TXT、DWG等文档格式。每一台电脑、每个服务器均可成为独立的服务器，从而实现数据的分布式协同或独立式外网协同。感谢秦工的热情分享！感谢秦工对我的帮助。如有其它建议或者疑问可@我，lfj_9413@qq.com。
 # 二、EngineerCMS运行在linux内核上的意义
 Linux内核占用资源少，适合在公网阿里云服务器上做对公网数据协同，一台服务器同时完成解释文档、上传、下载文档的全部过程，减少数据分布式传输解释效率低下的问题。
 # 三、编译过程
@@ -180,6 +180,10 @@ Running transaction
 
 * [root@bogon EngineerCMS-master]# ./main
 
+* 运行后监听端口，其他电脑无法访问，需要关闭linux防火墙！centos上命令
+
+* systemctl stop firewalld.service
+
 * Linux系统需要常驻后台运行，可使用这个语句执行：
 
 * nohup   ./main > pso.file 2>&1 &
@@ -242,7 +246,7 @@ Redhat使用了SELinux来增强安全，关闭的办法为：
 
 setenforce 0
  
-关闭防火墙的方法为：
+关闭防火墙的方法为：systemctl stop firewalld.service
 
 1. 永久性生效
 
